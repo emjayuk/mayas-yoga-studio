@@ -243,16 +243,7 @@ export default function Footer() {
               color: 'rgba(250, 246, 240, 0.38)',
               letterSpacing: '0.02em',
             }}>
-              © 2025 Maya&apos;s Yoga Studio. All rights reserved.
-            </p>
-            <p style={{
-              fontFamily: 'var(--font-body)',
-              fontSize: '0.7rem',
-              fontWeight: 300,
-              color: 'rgba(250, 246, 240, 0.38)',
-              letterSpacing: '0.02em',
-            }}>
-              Designed with ✦ for The Gambia
+              © 2026 Maya&apos;s Yoga Studio. All rights reserved.
             </p>
           </div>
         </div>
